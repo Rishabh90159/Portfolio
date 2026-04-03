@@ -19,7 +19,6 @@ import {
   Code,
   Database,
   Globe,
-  Download,
   Zap,
   Star,
   TrendingUp,
@@ -30,7 +29,6 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/navbar";
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Portfolio() {
   const projects = [
@@ -180,9 +178,25 @@ export default function Portfolio() {
   const experiences = [
     {
       title: "Full Stack Developer",
+      company: "SquareYards",
+      location: "Gurgaon",
+      period: "December 2025 – Present",
+      description:
+        "Working on full-stack web applications and business workflows, building scalable features, improving product usability, and contributing to reliable production systems.",
+      tech: [
+        "React.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs",
+      ],
+    },
+    {
+      title: "Full Stack Developer",
       company: "Neural Foundry",
       location: "Hyderabad",
-      period: "Feb 2025 – Present",
+      period: "Feb 2025 – December 2025",
       description:
         "Contributing to scalable full-stack web applications using modern frameworks, collaborating with cross-functional teams for seamless integrations and performance optimization.",
       tech: [
@@ -196,22 +210,13 @@ export default function Portfolio() {
         "Jest",
       ],
     },
-      {
+    {
       title: "Full Stack Developer",
       company: "Descriptive Solution Private Limited",
       location: "New Delhi",
-      period: "September 2024 – January 2025",
+      period: "January 2024 – February 2025",
       description:
-        "Continued from internship into a full-time role based on performance.",
-      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-    },
-    {
-      title: "Full Stack Developer (Intern)",
-      company: "Descriptive Solution Private Limited",
-      location: "New Delhi",
-      period: "February 2024 – August 2024",
-      description:
-        "Developed cyber threat intelligence application with modules for phishing, vishing, smishing, and deepfake awareness campaigns.",
+        "Worked as a full-time developer on web applications, building scalable frontend and backend features, improving usability, and contributing to production-ready solutions.",
       tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
     },
   ];
@@ -314,12 +319,6 @@ export default function Portfolio() {
                 <Button size="lg" variant="outline" asChild>
                   <a href="#projects">View Projects</a>
                 </Button>
-                <Link href="/Rishabh-gautam.pdf" download="Your-Name-Resume.pdf">
-                  <Button size="lg" variant="outline">
-                    <Download className="w-4 h-4" />
-                    Download Resume
-                  </Button>
-                </Link>
               </div>
 
               <div className="flex gap-4 animate-fade-in delay-500">
