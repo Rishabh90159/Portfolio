@@ -23,6 +23,10 @@ import {
   Zap,
   Star,
   TrendingUp,
+  Building2,
+  Workflow,
+  CheckCircle2,
+  MessagesSquare,
 } from "lucide-react";
 import Navbar from "@/components/navbar";
 import Image from "next/image";
@@ -31,19 +35,49 @@ import Link from "next/link";
 export default function Portfolio() {
   const projects = [
     {
+      title: "School Management SaaS Platform",
+      description:
+        "A SaaS platform that helps schools manage students, teachers, attendance, exams, homework, notices, and fees from one centralized system.",
+      tech: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Multi-Tenant SaaS",
+      ],
+      live: "https://multi-tenant-saas-platform-for-schools.onrender.com",
+      period: "Mar 2026 - Present",
+      image: "/cybersecurity-dashboard-with-threat-analytics.jpg",
+      audience: "Built for schools, coaching institutes, and education businesses",
+      problem:
+        "Schools often handle attendance, results, notices, and fee tracking across spreadsheets and disconnected tools, which slows down operations.",
+      solution:
+        "I built a centralized system with secure logins for admins, teachers, and students, plus isolated data for each school in a multi-tenant setup.",
+      highlights: [
+        "Secure login system for admins, teachers, and students",
+        "Separate data space for every school in the platform",
+        "Modules for attendance, exams, homework, notices, and fees",
+      ],
+    },
+    {
       title: "Ecommerce Web Application",
       description:
-        "A fully functional e-commerce platform with user authentication, product catalog, shopping cart, and secure payment integration.",
+        "An e-commerce web application that helps businesses showcase products, manage carts, and create a smooth online buying experience.",
       tech: ["React", "Node.js", "MongoDB", "Express.js", "Bootstrap"],
       github: "https://github.com/Rishabh-Gauta123/Ecommerce-Web-Application",
       live: "https://ecommerce-web-application-smnw.onrender.com/",
       period: "Dec 2024 - Jan 2025",
       image: "/modern-ecommerce-interface.png",
+      highlights: [
+        "Responsive storefront with product browsing and cart flow",
+        "Secure user accounts and checkout-ready experience",
+      ],
     },
-     {
+    {
       title: "Home Rental Application",
       description:
-        "A comprehensive home rental platform with property listings, user authentication, booking system, and payment integration for seamless rental experiences.",
+        "A rental platform for listing properties, managing bookings, and improving the experience for both property owners and renters.",
       tech: [
         "React.js",
         "Node.js",
@@ -56,18 +90,91 @@ export default function Portfolio() {
       live: "https://home-rental-forntend.onrender.com/",
       period: "Jul 2025 - Sep 2025",
       image: "/cybersecurity-dashboard-with-threat-analytics.jpg",
+      highlights: [
+        "Property discovery, booking workflows, and user accounts",
+        "Clean dashboard experience for modern rental use cases",
+      ],
     },
     {
       title: "Video Chat Application",
       description:
-        "WebRTC-based video calling app with screen sharing, chat functionality, and recording features for connecting with strangers or known contacts.",
+        "A real-time video communication app for meetings and online conversations with screen sharing, chat, and recording support.",
       tech: ["React", "WebRTC", "Socket.io", "JavaScript"],
       github: "https://github.com/Rishabh-Gauta123/Video_Call_aplication",
       live: "https://wemeet.onrender.com/",
       period: "Jan 2023 - May 2023",
       image: "/video-chat-application-interface-with-multiple-par.jpg",
+      highlights: [
+        "Real-time calls with screen sharing for collaboration",
+        "Integrated chat and recording to improve usability",
+      ],
     },
-   
+  ];
+
+  const services = [
+    {
+      title: "School Management Systems",
+      description:
+        "Custom portals for students, teachers, admins, attendance, fees, exams, and notices.",
+    },
+    {
+      title: "Admin Dashboards",
+      description:
+        "Role-based dashboards for operations, analytics, approvals, and day-to-day business workflows.",
+    },
+    {
+      title: "Business Automation Tools",
+      description:
+        "Internal tools that reduce manual work and streamline repetitive business processes.",
+    },
+    {
+      title: "Custom Web Applications",
+      description:
+        "Full-stack products built with scalable frontend, backend APIs, auth, and database design.",
+    },
+  ];
+
+  const clientTypes = [
+    "Schools",
+    "Coaching Institutes",
+    "Small Businesses",
+    "Startups needing MVPs",
+  ];
+
+  const processSteps = [
+    {
+      title: "Requirement Discussion",
+      description:
+        "We define the problem, users, features, and the best technical direction.",
+    },
+    {
+      title: "Demo / Proposal",
+      description:
+        "I share the approach, timeline, and a clear plan before development begins.",
+    },
+    {
+      title: "Development",
+      description:
+        "I build the product in milestones with regular updates and feedback loops.",
+    },
+    {
+      title: "Delivery",
+      description:
+        "You get a polished deployment, testing support, and a maintainable codebase.",
+    },
+  ];
+
+  const testimonials = [
+    {
+      quote:
+        "Rishabh approaches products with a practical mindset and builds features that are usable, scalable, and cleanly structured.",
+      author: "Product-Focused Collaboration Style",
+    },
+    {
+      quote:
+        "Strong in full-stack delivery, especially when a project needs secure roles, dashboards, and real-world business workflows.",
+      author: "Real-World SaaS Positioning",
+    },
   ];
 
   const experiences = [
@@ -90,15 +197,6 @@ export default function Portfolio() {
       ],
     },
       {
-      title: "Full Stack Developer",
-      company: "Descriptive Solution Private Limited",
-      location: "New Delhi",
-      period: "September 2024 – January 2025",
-      description:
-        "Continued from internship into a full-time role based on performance.",
-      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-    },
-    {
       title: "Full Stack Developer",
       company: "Descriptive Solution Private Limited",
       location: "New Delhi",
@@ -149,7 +247,7 @@ export default function Portfolio() {
               <div className="space-y-4">
                 <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary to-blue-600 text-white rounded-full text-sm font-medium shadow-lg animate-fade-in">
                   <Zap className="w-4 h-4 animate-pulse" />
-                  Full Stack Developer
+                  Available for Freelance Full-Stack Projects
                 </div>
 
                 <h1 className="text-5xl sm:text-6xl font-bold text-foreground leading-tight animate-fade-in">
@@ -160,11 +258,13 @@ export default function Portfolio() {
                 </h1>
 
                 <p className="text-xl text-muted-foreground leading-relaxed animate-fade-in delay-200">
-                  Passionate about building scalable, user-centric solutions
-                  with{" "}
-                  <span className="text-primary font-semibold">1+ years</span>{" "}
-                  of hands-on experience in modern web technologies and a strong
-                  foundation in problem-solving.
+                  I help schools and businesses build{" "}
+                  <span className="text-primary font-semibold">
+                    management systems, dashboards, and scalable web
+                    applications
+                  </span>{" "}
+                  with clean UX, reliable backend systems, and production-ready
+                  delivery.
                 </p>
               </div>
 
@@ -195,7 +295,7 @@ export default function Portfolio() {
                     </div>
                   </div>
                   <div className="text-sm text-muted-foreground">
-                    In collage on GFG
+                    In college on GFG
                   </div>
                 </div>
               </div>
@@ -204,12 +304,18 @@ export default function Portfolio() {
                 <Button
                   size="lg"
                   className="gap-2 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                  asChild
                 >
-                  <Mail className="w-4 h-4" />
-                  Get In Touch
+                  <a href="mailto:rgiiitdwd@gmail.com">
+                    <Mail className="w-4 h-4" />
+                    Hire Me
+                  </a>
+                </Button>
+                <Button size="lg" variant="outline" asChild>
+                  <a href="#projects">View Projects</a>
                 </Button>
                 <Link href="/Rishabh-gautam.pdf" download="Your-Name-Resume.pdf">
-                  <Button size="lg" variant="outline" className="...">
+                  <Button size="lg" variant="outline">
                     <Download className="w-4 h-4" />
                     Download Resume
                   </Button>
@@ -294,19 +400,18 @@ export default function Portfolio() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <p className="text-muted-foreground leading-relaxed text-lg">
-                I'm a passionate full-stack developer with expertise in the{" "}
+                I'm a passionate full-stack developer with strong experience in{" "}
                 <span className="text-primary font-semibold">MERN stack</span>,
-                dedicated to creating innovative and scalable web solutions.
-                With a strong foundation in data structures and algorithms, I
-                bring both technical depth and creative problem-solving to every
-                project.
+                SaaS workflows, and role-based business applications. I enjoy
+                building products that are not just functional, but structured
+                to scale, secure, and support real users.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                My journey in tech has been driven by curiosity and a desire to
-                build solutions that make a real difference. From developing
-                cyber threat intelligence applications to creating seamless
-                e-commerce experiences, I focus on writing clean, maintainable
-                code that scales.
+                My recent work includes a multi-tenant school management SaaS
+                platform with isolated tenant data, JWT authentication, and
+                modular features like attendance, exams, homework, notices, and
+                fees. For freelance clients, I focus on clean architecture,
+                fast delivery, and maintainable codebases.
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -481,6 +586,12 @@ export default function Portfolio() {
                     </Badge>
                   </div>
                   <div className="flex justify-between items-center p-2 rounded hover:bg-primary/5 transition-colors">
+                    <span className="font-medium">JWT / Auth Systems</span>
+                    <Badge variant="secondary" className="text-xs">
+                      Advanced
+                    </Badge>
+                  </div>
+                  <div className="flex justify-between items-center p-2 rounded hover:bg-primary/5 transition-colors">
                     <span className="font-medium">RESTful APIs</span>
                     <Badge variant="secondary" className="text-xs">
                      intermediate
@@ -529,9 +640,51 @@ export default function Portfolio() {
                       Intermediate
                     </Badge>
                   </div>
+                  <div className="flex justify-between items-center p-2 rounded hover:bg-primary/5 transition-colors">
+                    <span className="font-medium">Multi-Tenant Architecture</span>
+                    <Badge variant="secondary" className="text-xs">
+                      Intermediate
+                    </Badge>
+                  </div>
                 </div>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="services"
+        className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-muted/30 to-primary/5"
+      >
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold text-center mb-4 bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent">
+            Services I Offer
+          </h2>
+          <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
+            I build client-focused products that solve operational problems and
+            make day-to-day management easier.
+          </p>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {services.map((service, index) => (
+              <Card
+                key={index}
+                className="hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              >
+                <CardHeader>
+                  <div className="p-3 bg-primary/10 rounded-full w-fit">
+                    <Building2 className="w-6 h-6 text-primary" />
+                  </div>
+                  <CardTitle className="text-lg">{service.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    {service.description}
+                  </p>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
@@ -590,9 +743,15 @@ export default function Portfolio() {
             {projects.map((project, index) => (
               <Card
                 key={index}
-                className="group hover:shadow-xl hover:scale-105 transition-all duration-300 overflow-hidden"
+                className={`group hover:shadow-xl transition-all duration-300 overflow-hidden ${
+                  index === 0 ? "md:col-span-2 lg:col-span-3" : "hover:scale-105"
+                }`}
               >
-                <div className="relative h-48 overflow-hidden">
+                <div
+                  className={`relative overflow-hidden ${
+                    index === 0 ? "h-64" : "h-48"
+                  }`}
+                >
                   <Image
                     src={project.image || "/placeholder.svg"}
                     alt={project.title}
@@ -617,6 +776,29 @@ export default function Portfolio() {
                     {project.description}
                   </p>
 
+                  {project.audience ? (
+                    <div className="text-sm font-medium text-primary">
+                      {project.audience}
+                    </div>
+                  ) : null}
+
+                  {project.problem ? (
+                    <div className="rounded-lg border bg-muted/40 p-4 space-y-2">
+                      <div className="text-sm font-semibold text-foreground">
+                        Problem
+                      </div>
+                      <p className="text-sm text-muted-foreground leading-relaxed">
+                        {project.problem}
+                      </p>
+                      <div className="text-sm font-semibold text-foreground">
+                        Solution
+                      </div>
+                      <p className="text-sm text-muted-foreground leading-relaxed">
+                        {project.solution}
+                      </p>
+                    </div>
+                  ) : null}
+
                   <div className="flex flex-wrap gap-2">
                     {project.tech.map((tech, techIndex) => (
                       <Badge
@@ -629,22 +811,38 @@ export default function Portfolio() {
                     ))}
                   </div>
 
+                  {project.highlights ? (
+                    <div className="space-y-2">
+                      {project.highlights.map((item, itemIndex) => (
+                        <div
+                          key={itemIndex}
+                          className="text-xs text-muted-foreground leading-relaxed flex items-start gap-2"
+                        >
+                          <CheckCircle2 className="w-3.5 h-3.5 text-primary mt-0.5 shrink-0" />
+                          <span>{item}</span>
+                        </div>
+                      ))}
+                    </div>
+                  ) : null}
+
                   <div className="flex gap-2 pt-2">
-                    <Button
-                      size="sm"
-                      variant="outline"
-                      asChild
-                      className="gap-1 bg-transparent hover:bg-primary hover:text-primary-foreground transition-all duration-300"
-                    >
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                    {project.github ? (
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        asChild
+                        className="gap-1 bg-transparent hover:bg-primary hover:text-primary-foreground transition-all duration-300"
                       >
-                        <Github className="w-3 h-3" />
-                        Code
-                      </a>
-                    </Button>
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <Github className="w-3 h-3" />
+                          Code
+                        </a>
+                      </Button>
+                    ) : null}
                     <Button
                       size="sm"
                       asChild
@@ -656,10 +854,93 @@ export default function Portfolio() {
                         rel="noopener noreferrer"
                       >
                         <ExternalLink className="w-3 h-3" />
-                        Live
+                        {index === 0 ? "View Demo" : "Live"}
                       </a>
                     </Button>
+                    {index === 0 ? (
+                      <Button size="sm" variant="secondary" asChild>
+                        <a href="mailto:rgiiitdwd@gmail.com?subject=Request%20Demo%20for%20School%20Management%20SaaS">
+                          <MessagesSquare className="w-3 h-3" />
+                          Request Demo
+                        </a>
+                      </Button>
+                    ) : null}
                   </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="clients"
+        className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-muted/30 to-primary/5"
+      >
+        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8">
+          <Card className="hover:shadow-xl transition-all duration-300">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Building2 className="w-5 h-5 text-primary" />
+                Who I Work With
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="grid grid-cols-2 gap-3">
+              {clientTypes.map((client, index) => (
+                <div
+                  key={index}
+                  className="rounded-lg border bg-background px-4 py-3 text-sm font-medium"
+                >
+                  {client}
+                </div>
+              ))}
+            </CardContent>
+          </Card>
+
+          <Card className="hover:shadow-xl transition-all duration-300">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Workflow className="w-5 h-5 text-primary" />
+                Process
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              {processSteps.map((step, index) => (
+                <div key={index} className="flex gap-4">
+                  <div className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-semibold shrink-0">
+                    {index + 1}
+                  </div>
+                  <div>
+                    <div className="font-medium">{step.title}</div>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      <section id="trust" className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold text-center mb-4 bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent">
+            Why Clients Can Trust My Work
+          </h2>
+          <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
+            I focus on real-world delivery: secure roles, scalable architecture,
+            maintainable code, and products built around business use cases.
+          </p>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {testimonials.map((item, index) => (
+              <Card key={index} className="hover:shadow-lg transition-all duration-300">
+                <CardContent className="p-6">
+                  <p className="text-muted-foreground leading-relaxed mb-4">
+                    “{item.quote}”
+                  </p>
+                  <div className="font-medium text-foreground">{item.author}</div>
                 </CardContent>
               </Card>
             ))}
@@ -676,8 +957,9 @@ export default function Portfolio() {
             Let's Connect
           </h2>
           <p className="text-lg text-muted-foreground mb-12 max-w-2xl mx-auto">
-            Ready to turn your ideas into reality? I'm always excited to work on
-            new projects and collaborate with passionate teams.
+            Need a developer for a SaaS product, admin dashboard, or full-stack
+            web application? I’m available for freelance projects and happy to
+            discuss your idea.
           </p>
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
